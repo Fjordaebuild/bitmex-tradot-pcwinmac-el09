@@ -1,4 +1,4 @@
-# 
+# نهائي BitMEX bot التداول امتدادات for Mac OS | VIP BitMEX bot التداول امتدادات for PC Windows. Featuring استراتيجية العودة إلى المتوسط and مجموعات السيولة DEX — optimized for maximum performance.
 
 
 
